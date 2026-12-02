@@ -1,0 +1,560 @@
+[
+  {
+    "roi_index": 1,
+    "roi_name": "Frontal Pole",
+    "system": "Cortical",
+    "mni_x": -24.95,
+    "mni_y": 53.0,
+    "mni_z": 7.53,
+    "mean_gat_importance": 0.1813
+  },
+  {
+    "roi_index": 2,
+    "roi_name": "Insular Cortex",
+    "system": "Cortical",
+    "mni_x": -36.71,
+    "mni_y": 1.44,
+    "mni_z": -0.17,
+    "mean_gat_importance": 0.2995
+  },
+  {
+    "roi_index": 3,
+    "roi_name": "Superior Frontal Gyrus",
+    "system": "Cortical",
+    "mni_x": -14.19,
+    "mni_y": 18.79,
+    "mni_z": 56.64,
+    "mean_gat_importance": 0.1216
+  },
+  {
+    "roi_index": 4,
+    "roi_name": "Middle Frontal Gyrus",
+    "system": "Cortical",
+    "mni_x": -38.32,
+    "mni_y": 18.59,
+    "mni_z": 42.34,
+    "mean_gat_importance": 0.4336
+  },
+  {
+    "roi_index": 5,
+    "roi_name": "Inferior Frontal Gyrus, pars triangularis",
+    "system": "Cortical",
+    "mni_x": -49.99,
+    "mni_y": 28.57,
+    "mni_z": 8.8,
+    "mean_gat_importance": 0.3222
+  },
+  {
+    "roi_index": 6,
+    "roi_name": "Inferior Frontal Gyrus, pars opercularis",
+    "system": "Cortical",
+    "mni_x": -50.93,
+    "mni_y": 14.75,
+    "mni_z": 15.31,
+    "mean_gat_importance": 0.0208
+  },
+  {
+    "roi_index": 7,
+    "roi_name": "Precentral Gyrus",
+    "system": "Cortical",
+    "mni_x": -34.27,
+    "mni_y": -11.51,
+    "mni_z": 49.31,
+    "mean_gat_importance": 0.1092
+  },
+  {
+    "roi_index": 8,
+    "roi_name": "Temporal Pole",
+    "system": "Cortical",
+    "mni_x": -40.63,
+    "mni_y": 11.14,
+    "mni_z": -29.7,
+    "mean_gat_importance": 0.411
+  },
+  {
+    "roi_index": 9,
+    "roi_name": "Superior Temporal Gyrus, anterior division",
+    "system": "Cortical",
+    "mni_x": -56.19,
+    "mni_y": -3.65,
+    "mni_z": -8.32,
+    "mean_gat_importance": 0.6388
+  },
+  {
+    "roi_index": 10,
+    "roi_name": "Superior Temporal Gyrus, posterior division",
+    "system": "Cortical",
+    "mni_x": -60.65,
+    "mni_y": -27.36,
+    "mni_z": 2.36,
+    "mean_gat_importance": 0.1033
+  },
+  {
+    "roi_index": 11,
+    "roi_name": "Middle Temporal Gyrus, anterior division",
+    "system": "Cortical",
+    "mni_x": -57.61,
+    "mni_y": -4.04,
+    "mni_z": -22.35,
+    "mean_gat_importance": 0.7864
+  },
+  {
+    "roi_index": 12,
+    "roi_name": "Middle Temporal Gyrus, posterior division",
+    "system": "Cortical",
+    "mni_x": -61.31,
+    "mni_y": -27.29,
+    "mni_z": -11.54,
+    "mean_gat_importance": 0.1963
+  },
+  {
+    "roi_index": 13,
+    "roi_name": "Middle Temporal Gyrus, temporooccipital part",
+    "system": "Cortical",
+    "mni_x": -57.84,
+    "mni_y": -53.07,
+    "mni_z": 0.83,
+    "mean_gat_importance": 0.3687
+  },
+  {
+    "roi_index": 14,
+    "roi_name": "Inferior Temporal Gyrus, anterior division",
+    "system": "Cortical",
+    "mni_x": -48.29,
+    "mni_y": -5.08,
+    "mni_z": -39.35,
+    "mean_gat_importance": 0.716
+  },
+  {
+    "roi_index": 15,
+    "roi_name": "Inferior Temporal Gyrus, posterior division",
+    "system": "Cortical",
+    "mni_x": -53.66,
+    "mni_y": -28.61,
+    "mni_z": -26.02,
+    "mean_gat_importance": 0.8279
+  },
+  {
+    "roi_index": 16,
+    "roi_name": "Inferior Temporal Gyrus, temporooccipital part",
+    "system": "Cortical",
+    "mni_x": -51.94,
+    "mni_y": -53.48,
+    "mni_z": -16.6,
+    "mean_gat_importance": 0.5817
+  },
+  {
+    "roi_index": 17,
+    "roi_name": "Postcentral Gyrus",
+    "system": "Cortical",
+    "mni_x": -38.53,
+    "mni_y": -27.75,
+    "mni_z": 51.86,
+    "mean_gat_importance": 0.1553
+  },
+  {
+    "roi_index": 18,
+    "roi_name": "Superior Parietal Lobule",
+    "system": "Cortical",
+    "mni_x": -29.38,
+    "mni_y": -49.55,
+    "mni_z": 57.65,
+    "mean_gat_importance": 0.4539
+  },
+  {
+    "roi_index": 19,
+    "roi_name": "Supramarginal Gyrus, anterior division",
+    "system": "Cortical",
+    "mni_x": -56.93,
+    "mni_y": -32.79,
+    "mni_z": 37.3,
+    "mean_gat_importance": 0.2002
+  },
+  {
+    "roi_index": 20,
+    "roi_name": "Supramarginal Gyrus, posterior division",
+    "system": "Cortical",
+    "mni_x": -54.87,
+    "mni_y": -46.2,
+    "mni_z": 33.44,
+    "mean_gat_importance": 0.2173
+  },
+  {
+    "roi_index": 21,
+    "roi_name": "Angular Gyrus",
+    "system": "Cortical",
+    "mni_x": -50.39,
+    "mni_y": -55.68,
+    "mni_z": 29.97,
+    "mean_gat_importance": 0.2361
+  },
+  {
+    "roi_index": 22,
+    "roi_name": "Lateral Occipital Cortex, superior division",
+    "system": "Cortical",
+    "mni_x": -32.16,
+    "mni_y": -72.88,
+    "mni_z": 38.02,
+    "mean_gat_importance": 0.2575
+  },
+  {
+    "roi_index": 23,
+    "roi_name": "Lateral Occipital Cortex, inferior division",
+    "system": "Cortical",
+    "mni_x": -45.18,
+    "mni_y": -75.62,
+    "mni_z": -2.0,
+    "mean_gat_importance": 0.4626
+  },
+  {
+    "roi_index": 24,
+    "roi_name": "Intracalcarine Cortex",
+    "system": "Cortical",
+    "mni_x": -10.3,
+    "mni_y": -74.96,
+    "mni_z": 8.1,
+    "mean_gat_importance": 0.0735
+  },
+  {
+    "roi_index": 25,
+    "roi_name": "Frontal Medial Cortex",
+    "system": "Cortical",
+    "mni_x": -5.13,
+    "mni_y": 43.54,
+    "mni_z": -18.34,
+    "mean_gat_importance": 0.5598
+  },
+  {
+    "roi_index": 26,
+    "roi_name": "Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)",
+    "system": "Cortical",
+    "mni_x": -5.61,
+    "mni_y": -2.57,
+    "mni_z": 56.26,
+    "mean_gat_importance": 0.3859
+  },
+  {
+    "roi_index": 27,
+    "roi_name": "Subcallosal Cortex",
+    "system": "Cortical",
+    "mni_x": -5.25,
+    "mni_y": 20.66,
+    "mni_z": -15.06,
+    "mean_gat_importance": 0.4688
+  },
+  {
+    "roi_index": 28,
+    "roi_name": "Paracingulate Gyrus",
+    "system": "Cortical",
+    "mni_x": -6.49,
+    "mni_y": 36.83,
+    "mni_z": 20.88,
+    "mean_gat_importance": 0.2933
+  },
+  {
+    "roi_index": 29,
+    "roi_name": "Cingulate Gyrus, anterior division",
+    "system": "Cortical",
+    "mni_x": -4.74,
+    "mni_y": 18.06,
+    "mni_z": 24.66,
+    "mean_gat_importance": 0.2038
+  },
+  {
+    "roi_index": 30,
+    "roi_name": "Cingulate Gyrus, posterior division",
+    "system": "Cortical",
+    "mni_x": -5.99,
+    "mni_y": -37.57,
+    "mni_z": 29.8,
+    "mean_gat_importance": 0.3855
+  },
+  {
+    "roi_index": 31,
+    "roi_name": "Precuneous Cortex",
+    "system": "Cortical",
+    "mni_x": -7.89,
+    "mni_y": -59.95,
+    "mni_z": 37.4,
+    "mean_gat_importance": 0.4122
+  },
+  {
+    "roi_index": 32,
+    "roi_name": "Cuneal Cortex",
+    "system": "Cortical",
+    "mni_x": -8.47,
+    "mni_y": -80.29,
+    "mni_z": 27.24,
+    "mean_gat_importance": 0.4603
+  },
+  {
+    "roi_index": 33,
+    "roi_name": "Frontal Orbital Cortex",
+    "system": "Cortical",
+    "mni_x": -29.7,
+    "mni_y": 23.81,
+    "mni_z": -16.5,
+    "mean_gat_importance": 0.517
+  },
+  {
+    "roi_index": 34,
+    "roi_name": "Parahippocampal Gyrus, anterior division",
+    "system": "Cortical",
+    "mni_x": -21.89,
+    "mni_y": -9.0,
+    "mni_z": -30.41,
+    "mean_gat_importance": 0.9221
+  },
+  {
+    "roi_index": 35,
+    "roi_name": "Parahippocampal Gyrus, posterior division",
+    "system": "Cortical",
+    "mni_x": -21.9,
+    "mni_y": -32.37,
+    "mni_z": -16.98,
+    "mean_gat_importance": 0.6729
+  },
+  {
+    "roi_index": 36,
+    "roi_name": "Lingual Gyrus",
+    "system": "Cortical",
+    "mni_x": -12.51,
+    "mni_y": -65.35,
+    "mni_z": -5.44,
+    "mean_gat_importance": 0.2071
+  },
+  {
+    "roi_index": 37,
+    "roi_name": "Temporal Fusiform Cortex, anterior division",
+    "system": "Cortical",
+    "mni_x": -31.75,
+    "mni_y": -4.59,
+    "mni_z": -42.2,
+    "mean_gat_importance": 0.9468
+  },
+  {
+    "roi_index": 38,
+    "roi_name": "Temporal Fusiform Cortex, posterior division",
+    "system": "Cortical",
+    "mni_x": -36.08,
+    "mni_y": -29.5,
+    "mni_z": -25.04,
+    "mean_gat_importance": 0.706
+  },
+  {
+    "roi_index": 39,
+    "roi_name": "Temporal Occipital Fusiform Cortex",
+    "system": "Cortical",
+    "mni_x": -33.56,
+    "mni_y": -53.69,
+    "mni_z": -16.05,
+    "mean_gat_importance": 0.4248
+  },
+  {
+    "roi_index": 40,
+    "roi_name": "Occipital Fusiform Gyrus",
+    "system": "Cortical",
+    "mni_x": -26.41,
+    "mni_y": -76.67,
+    "mni_z": -13.67,
+    "mean_gat_importance": 0.5953
+  },
+  {
+    "roi_index": 41,
+    "roi_name": "Frontal Opercular Cortex",
+    "system": "Cortical",
+    "mni_x": -39.61,
+    "mni_y": 18.45,
+    "mni_z": 4.54,
+    "mean_gat_importance": 0.4367
+  },
+  {
+    "roi_index": 42,
+    "roi_name": "Central Opercular Cortex",
+    "system": "Cortical",
+    "mni_x": -47.88,
+    "mni_y": -8.33,
+    "mni_z": 11.75,
+    "mean_gat_importance": 0.1588
+  },
+  {
+    "roi_index": 43,
+    "roi_name": "Parietal Opercular Cortex",
+    "system": "Cortical",
+    "mni_x": -48.44,
+    "mni_y": -31.65,
+    "mni_z": 20.39,
+    "mean_gat_importance": 0.021
+  },
+  {
+    "roi_index": 44,
+    "roi_name": "Planum Polare",
+    "system": "Cortical",
+    "mni_x": -46.57,
+    "mni_y": -5.92,
+    "mni_z": -7.49,
+    "mean_gat_importance": 0.257
+  },
+  {
+    "roi_index": 45,
+    "roi_name": "Heschl's Gyrus (includes H1 and H2)",
+    "system": "Cortical",
+    "mni_x": -45.27,
+    "mni_y": -20.22,
+    "mni_z": 7.08,
+    "mean_gat_importance": 0.0273
+  },
+  {
+    "roi_index": 46,
+    "roi_name": "Planum Temporale",
+    "system": "Cortical",
+    "mni_x": -52.51,
+    "mni_y": -29.79,
+    "mni_z": 10.92,
+    "mean_gat_importance": 0.0217
+  },
+  {
+    "roi_index": 47,
+    "roi_name": "Supracalcarine Cortex",
+    "system": "Cortical",
+    "mni_x": -16.42,
+    "mni_y": -65.05,
+    "mni_z": 15.79,
+    "mean_gat_importance": 0.3663
+  },
+  {
+    "roi_index": 48,
+    "roi_name": "Occipital Pole",
+    "system": "Cortical",
+    "mni_x": -16.99,
+    "mni_y": -96.53,
+    "mni_z": 6.86,
+    "mean_gat_importance": 0.6059
+  },
+  {
+    "roi_index": 49,
+    "roi_name": "Left Thalamus",
+    "system": "Subcortical",
+    "mni_x": -10.14,
+    "mni_y": -19.35,
+    "mni_z": 6.17,
+    "mean_gat_importance": 0.1514
+  },
+  {
+    "roi_index": 50,
+    "roi_name": "Left Caudate",
+    "system": "Subcortical",
+    "mni_x": -12.69,
+    "mni_y": 9.78,
+    "mni_z": 9.42,
+    "mean_gat_importance": 0.3741
+  },
+  {
+    "roi_index": 51,
+    "roi_name": "Left Putamen",
+    "system": "Subcortical",
+    "mni_x": -24.89,
+    "mni_y": 0.76,
+    "mni_z": 0.25,
+    "mean_gat_importance": 0.1245
+  },
+  {
+    "roi_index": 52,
+    "roi_name": "Left Pallidum",
+    "system": "Subcortical",
+    "mni_x": -19.27,
+    "mni_y": -4.7,
+    "mni_z": -1.27,
+    "mean_gat_importance": 0.4353
+  },
+  {
+    "roi_index": 53,
+    "roi_name": "Left Hippocampus",
+    "system": "Subcortical",
+    "mni_x": -24.85,
+    "mni_y": -22.22,
+    "mni_z": -14.34,
+    "mean_gat_importance": 0.2741
+  },
+  {
+    "roi_index": 54,
+    "roi_name": "Left Amygdala",
+    "system": "Subcortical",
+    "mni_x": -22.58,
+    "mni_y": -4.86,
+    "mni_z": -18.14,
+    "mean_gat_importance": 0.5575
+  },
+  {
+    "roi_index": 55,
+    "roi_name": "Left Accumbens",
+    "system": "Subcortical",
+    "mni_x": -9.51,
+    "mni_y": 11.44,
+    "mni_z": -7.26,
+    "mean_gat_importance": 0.5176
+  },
+  {
+    "roi_index": 56,
+    "roi_name": "Right Thalamus",
+    "system": "Subcortical",
+    "mni_x": 10.89,
+    "mni_y": -18.33,
+    "mni_z": 6.58,
+    "mean_gat_importance": 0.1206
+  },
+  {
+    "roi_index": 57,
+    "roi_name": "Right Caudate",
+    "system": "Subcortical",
+    "mni_x": 13.28,
+    "mni_y": 10.32,
+    "mni_z": 10.44,
+    "mean_gat_importance": 0.2119
+  },
+  {
+    "roi_index": 58,
+    "roi_name": "Right Putamen",
+    "system": "Subcortical",
+    "mni_x": 25.49,
+    "mni_y": 1.94,
+    "mni_z": 0.25,
+    "mean_gat_importance": 0.2546
+  },
+  {
+    "roi_index": 59,
+    "roi_name": "Right Pallidum",
+    "system": "Subcortical",
+    "mni_x": 19.98,
+    "mni_y": -3.85,
+    "mni_z": -1.13,
+    "mean_gat_importance": 0.2627
+  },
+  {
+    "roi_index": 60,
+    "roi_name": "Right Hippocampus",
+    "system": "Subcortical",
+    "mni_x": 26.37,
+    "mni_y": -20.59,
+    "mni_z": -14.67,
+    "mean_gat_importance": 0.2624
+  },
+  {
+    "roi_index": 61,
+    "roi_name": "Right Amygdala",
+    "system": "Subcortical",
+    "mni_x": 22.99,
+    "mni_y": -3.7,
+    "mni_z": -18.08,
+    "mean_gat_importance": 0.585
+  },
+  {
+    "roi_index": 62,
+    "roi_name": "Right Accumbens",
+    "system": "Subcortical",
+    "mni_x": 9.48,
+    "mni_y": 12.1,
+    "mni_z": -6.64,
+    "mean_gat_importance": 0.3627
+  }
+]

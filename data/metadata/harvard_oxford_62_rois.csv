@@ -1,0 +1,63 @@
+roi_index,roi_name,system,mni_x,mni_y,mni_z,mean_gat_importance
+1,Frontal Pole,Cortical,-24.95,53.0,7.53,0.1813
+2,Insular Cortex,Cortical,-36.71,1.44,-0.17,0.2995
+3,Superior Frontal Gyrus,Cortical,-14.19,18.79,56.64,0.1216
+4,Middle Frontal Gyrus,Cortical,-38.32,18.59,42.34,0.4336
+5,"Inferior Frontal Gyrus, pars triangularis",Cortical,-49.99,28.57,8.8,0.3222
+6,"Inferior Frontal Gyrus, pars opercularis",Cortical,-50.93,14.75,15.31,0.0208
+7,Precentral Gyrus,Cortical,-34.27,-11.51,49.31,0.1092
+8,Temporal Pole,Cortical,-40.63,11.14,-29.7,0.411
+9,"Superior Temporal Gyrus, anterior division",Cortical,-56.19,-3.65,-8.32,0.6388
+10,"Superior Temporal Gyrus, posterior division",Cortical,-60.65,-27.36,2.36,0.1033
+11,"Middle Temporal Gyrus, anterior division",Cortical,-57.61,-4.04,-22.35,0.7864
+12,"Middle Temporal Gyrus, posterior division",Cortical,-61.31,-27.29,-11.54,0.1963
+13,"Middle Temporal Gyrus, temporooccipital part",Cortical,-57.84,-53.07,0.83,0.3687
+14,"Inferior Temporal Gyrus, anterior division",Cortical,-48.29,-5.08,-39.35,0.716
+15,"Inferior Temporal Gyrus, posterior division",Cortical,-53.66,-28.61,-26.02,0.8279
+16,"Inferior Temporal Gyrus, temporooccipital part",Cortical,-51.94,-53.48,-16.6,0.5817
+17,Postcentral Gyrus,Cortical,-38.53,-27.75,51.86,0.1553
+18,Superior Parietal Lobule,Cortical,-29.38,-49.55,57.65,0.4539
+19,"Supramarginal Gyrus, anterior division",Cortical,-56.93,-32.79,37.3,0.2002
+20,"Supramarginal Gyrus, posterior division",Cortical,-54.87,-46.2,33.44,0.2173
+21,Angular Gyrus,Cortical,-50.39,-55.68,29.97,0.2361
+22,"Lateral Occipital Cortex, superior division",Cortical,-32.16,-72.88,38.02,0.2575
+23,"Lateral Occipital Cortex, inferior division",Cortical,-45.18,-75.62,-2.0,0.4626
+24,Intracalcarine Cortex,Cortical,-10.3,-74.96,8.1,0.0735
+25,Frontal Medial Cortex,Cortical,-5.13,43.54,-18.34,0.5598
+26,Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex),Cortical,-5.61,-2.57,56.26,0.3859
+27,Subcallosal Cortex,Cortical,-5.25,20.66,-15.06,0.4688
+28,Paracingulate Gyrus,Cortical,-6.49,36.83,20.88,0.2933
+29,"Cingulate Gyrus, anterior division",Cortical,-4.74,18.06,24.66,0.2038
+30,"Cingulate Gyrus, posterior division",Cortical,-5.99,-37.57,29.8,0.3855
+31,Precuneous Cortex,Cortical,-7.89,-59.95,37.4,0.4122
+32,Cuneal Cortex,Cortical,-8.47,-80.29,27.24,0.4603
+33,Frontal Orbital Cortex,Cortical,-29.7,23.81,-16.5,0.517
+34,"Parahippocampal Gyrus, anterior division",Cortical,-21.89,-9.0,-30.41,0.9221
+35,"Parahippocampal Gyrus, posterior division",Cortical,-21.9,-32.37,-16.98,0.6729
+36,Lingual Gyrus,Cortical,-12.51,-65.35,-5.44,0.2071
+37,"Temporal Fusiform Cortex, anterior division",Cortical,-31.75,-4.59,-42.2,0.9468
+38,"Temporal Fusiform Cortex, posterior division",Cortical,-36.08,-29.5,-25.04,0.706
+39,Temporal Occipital Fusiform Cortex,Cortical,-33.56,-53.69,-16.05,0.4248
+40,Occipital Fusiform Gyrus,Cortical,-26.41,-76.67,-13.67,0.5953
+41,Frontal Opercular Cortex,Cortical,-39.61,18.45,4.54,0.4367
+42,Central Opercular Cortex,Cortical,-47.88,-8.33,11.75,0.1588
+43,Parietal Opercular Cortex,Cortical,-48.44,-31.65,20.39,0.021
+44,Planum Polare,Cortical,-46.57,-5.92,-7.49,0.257
+45,Heschl's Gyrus (includes H1 and H2),Cortical,-45.27,-20.22,7.08,0.0273
+46,Planum Temporale,Cortical,-52.51,-29.79,10.92,0.0217
+47,Supracalcarine Cortex,Cortical,-16.42,-65.05,15.79,0.3663
+48,Occipital Pole,Cortical,-16.99,-96.53,6.86,0.6059
+49,Left Thalamus,Subcortical,-10.14,-19.35,6.17,0.1514
+50,Left Caudate,Subcortical,-12.69,9.78,9.42,0.3741
+51,Left Putamen,Subcortical,-24.89,0.76,0.25,0.1245
+52,Left Pallidum,Subcortical,-19.27,-4.7,-1.27,0.4353
+53,Left Hippocampus,Subcortical,-24.85,-22.22,-14.34,0.2741
+54,Left Amygdala,Subcortical,-22.58,-4.86,-18.14,0.5575
+55,Left Accumbens,Subcortical,-9.51,11.44,-7.26,0.5176
+56,Right Thalamus,Subcortical,10.89,-18.33,6.58,0.1206
+57,Right Caudate,Subcortical,13.28,10.32,10.44,0.2119
+58,Right Putamen,Subcortical,25.49,1.94,0.25,0.2546
+59,Right Pallidum,Subcortical,19.98,-3.85,-1.13,0.2627
+60,Right Hippocampus,Subcortical,26.37,-20.59,-14.67,0.2624
+61,Right Amygdala,Subcortical,22.99,-3.7,-18.08,0.585
+62,Right Accumbens,Subcortical,9.48,12.1,-6.64,0.3627

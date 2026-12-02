@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Large raw MRI / neuroimaging files
+*.nii
+*.nii.gz
+*.dcm
+*.mnc
+data/raw/
+dataset/
+datasets/
+raw_data/
+RawData/
+
+# Large trained ML model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.keras
+
+# Large arrays (except the lightweight preprocessed sample scans kept for the demo server)
+*.npy
+*.npz
+!data/preprocessed/structural/*.npy
+
+# Generated caches / temporary / debug files
+*.tmp
+*.cache
+test_*.png
+
+# Streamlit & Environment secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Logs
+*.log
+logs/

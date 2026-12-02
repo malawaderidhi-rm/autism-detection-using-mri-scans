@@ -1,0 +1,21 @@
+# Core Backend API & Web Dashboard
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+streamlit>=1.35.0
+
+# Neuroimaging & Scientific Computing
+nibabel>=5.2.0
+nilearn>=0.10.4
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+matplotlib>=3.9.0
+scikit-learn>=1.5.0
+pillow>=10.3.0
+
+# Deep Learning & Graph Neural Networks (Required for training / pipeline scripts in src/)
+torch>=2.1.0
+torch-geometric>=2.5.0
+# Optional (required only for raw T1 skull-stripping & MNI registration in src/preprocess_t1.py):
+# antspyx

@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #F7F0E6;
+    --bg-card: #FFF9F0;
+    --bg-card-subtle: #FAF3E8;
+    --bg-surface: #F2E7D8;
+    --border-beige: #E6D5C3;
+    --border-subtle: #EFE4D6;
+    
+    --heading-espresso: #43261B;
+    --accent-terracotta: #6F3E2A;
+    --accent-amber: #B8795D;
+    --text-body: #543729;
+    --text-muted: #806A5B;
+    
+    --font-serif: "Playfair Display", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--heading-espresso);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, .font-serif-heading {
+    font-family: var(--font-serif);
+    color: var(--heading-espresso);
+  }
+}
+
+/* Custom Minimal Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F0E6;
+}
+::-webkit-scrollbar-thumb {
+  background: #D8C7B5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8795D;
+}
+
+/* Warm Ivory Cards & Surfaces */
+.warm-card {
+  background-color: #FFF9F0;
+  border: 1px solid #E6D5C3;
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+  box-shadow: 0 4px 20px -2px rgba(67, 38, 27, 0.03), 0 2px 6px -1px rgba(67, 38, 27, 0.02);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.warm-card:hover {
+  border-color: #D8BFA6;
+  box-shadow: 0 8px 24px -4px rgba(67, 38, 27, 0.05);
+}
+
+.warm-card-subtle {
+  background-color: #FAF3E8;
+  border: 1px solid #EFE4D6;
+  border-radius: 1rem;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #FFF9F0 0%, #FAF2E6 65%, #F5EAE0 100%);
+  border: 1px solid #E6D5C3;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 30px -4px rgba(67, 38, 27, 0.04);
+}
+
+/* Navigation Active Pill */
+.nav-pill-active {
+  background: linear-gradient(135deg, #6F3E2A 0%, #593120 100%);
+  color: #FFFFFF !important;
+  box-shadow: 0 4px 12px -1px rgba(111, 62, 42, 0.25);
+}
+
+.nav-pill-inactive {
+  color: #6F584B;
+}
+.nav-pill-inactive:hover {
+  background-color: #F5EAE0;
+  color: #43261B;
+}
+
+/* Severity Class Badges */
+.badge-low-severity {
+  background-color: #EDF5EC;
+  color: #2F6131;
+  border: 1px solid #BED8BC;
+}
+
+.badge-mod-severity {
+  background-color: #FCF5E8;
+  color: #8C5E2B;
+  border: 1px solid #F0D8B4;
+}
+
+.badge-high-severity {
+  background-color: #FDF0ED;
+  color: #9E3B30;
+  border: 1px solid #F5C4BD;
+}
+
+/* Contrast Scan Viewing Canvas */
+.mri-canvas-dark {
+  background-color: #0B0F19;
+  border: 1px solid #1E293B;
+  border-radius: 1rem;
+}
+
+/* Focus and Accessibility */
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid #6F3E2A;
+  outline-offset: 2px;
+}
